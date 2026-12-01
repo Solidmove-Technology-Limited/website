@@ -19,6 +19,7 @@
     .navbar { background:rgba(7,11,22,.88); }
     .nav-links a { color:#c0c9d8; }
     .nav-cta { color:var(--primary)!important; }
+    .hamburger { background:transparent; border:0; padding:6px; }
     .hero { min-height:760px; padding:150px 0 100px; }
     .hero-grid { grid-template-columns:1.08fr .92fr; gap:48px; }
     .hero-title { max-width:720px; font-size:clamp(42px,5.6vw,70px); letter-spacing:-2.8px; }
@@ -270,15 +271,6 @@
     </div>
   </footer>
   <script src="script.js"></script>
-  <script>
-    const menuButton = document.querySelector('.hamburger');
-    const menu = document.querySelector('.nav-links');
-    if (menuButton && menu) {
-      menuButton.addEventListener('click', () => {
-        const isOpen = menu.classList.toggle('active');
-        menuButton.setAttribute('aria-expanded', String(isOpen));
-      });
-    }
-  </script>
+
 </body>
 </html>

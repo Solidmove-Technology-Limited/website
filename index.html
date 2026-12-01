@@ -19,6 +19,29 @@
     .navbar { background:rgba(7,11,22,.88); }
     .nav-links a { color:#c0c9d8; }
     .nav-cta { color:var(--primary)!important; }
+    .brand-mark { width:38px; height:38px; object-fit:contain; flex:0 0 auto; }
+    .footer-mark { width:54px; height:54px; object-fit:contain; display:block; margin-bottom:10px; }
+    .ai-showcase { padding:100px 0; background:linear-gradient(180deg,#080e1c,#070b16); }
+    .ai-showcase-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+    .ai-copy h2 { font-size:clamp(30px,4vw,44px); line-height:1.15; margin:12px 0 18px; }
+    .ai-copy p { color:var(--gray); line-height:1.85; margin-bottom:18px; }
+    .ai-tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:22px; }
+    .ai-tags span { border:1px solid var(--border); background:rgba(255,255,255,.04); padding:8px 12px; border-radius:30px; color:#dce6f5; font-size:12px; }
+    .ai-device { border:1px solid rgba(255,255,255,.15); border-radius:22px; background:#0d1020; padding:18px; box-shadow:0 25px 80px rgba(0,0,0,.35); }
+    .ai-device-head { display:flex; justify-content:space-between; align-items:center; padding:4px 2px 16px; border-bottom:1px solid var(--border); }
+    .ai-device-brand { display:flex; align-items:center; gap:10px; font-weight:800; }
+    .ai-device-brand img { width:34px; height:34px; }
+    .ai-status { color:#65dfac; font-size:11px; }
+    .ai-welcome { padding:20px 4px 16px; }
+    .ai-welcome small { color:#b5a2ff; font-weight:700; letter-spacing:1px; }
+    .ai-welcome h3 { font-size:23px; margin:7px 0; }
+    .ai-welcome p { color:var(--gray); font-size:13px; }
+    .ai-modules { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+    .ai-module { padding:14px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.035); }
+    .ai-module b { display:block; font-size:13px; margin-bottom:5px; }
+    .ai-module small { color:var(--gray); font-size:11px; line-height:1.5; }
+    .ai-module-icon { font-size:18px; margin-bottom:7px; display:block; }
+    .ai-note { color:#8995aa; font-size:11px; line-height:1.6; margin-top:14px; }
     .hamburger { background:transparent; border:0; padding:6px; }
     .hero { min-height:760px; padding:150px 0 100px; }
     .hero-grid { grid-template-columns:1.08fr .92fr; gap:48px; }
@@ -83,7 +106,8 @@
     .footer-bottom { display:flex; justify-content:space-between; gap:20px; padding:20px 0; border-top:1px solid var(--border); color:var(--gray); font-size:12px; }
     .text-link { color:var(--primary); text-decoration:underline; text-underline-offset:3px; }
     @media(max-width:900px) {
-      .hero-grid,.company-grid { grid-template-columns:1fr; text-align:center; }
+      .hero-grid,.company-grid,.ai-showcase-grid { grid-template-columns:1fr; text-align:center; }
+      .ai-tags { justify-content:center; }
       .hero-subtitle { margin-left:auto; margin-right:auto; }
       .hero-buttons,.hero-stats { justify-content:center; }
       .hero-visual { min-height:300px; }
@@ -98,6 +122,7 @@
       .hero-title { font-size:42px; letter-spacing:-1.8px; }
       .hero-stats { gap:20px; }
       .values-grid,.tech-grid,.product-grid,.chain-products { grid-template-columns:1fr; }
+      .ai-modules { grid-template-columns:repeat(2,1fr); }
       .orb-animation { transform:scale(.72); margin:-25px 0; }
       .section-header h2 { font-size:32px; }
       .footer-grid { grid-template-columns:1fr 1fr; }
@@ -114,13 +139,14 @@
   <nav class="navbar" aria-label="Main navigation">
     <div class="container">
       <a href="index.html" class="nav-brand" aria-label="SolidMove home">
-        <span class="logo-icon">◆</span>
+        <img class="brand-mark" src="assets/solidmove-mark.svg" alt="SolidMove mark">
         <span class="brand-text"><span class="logo-text">SOLIDMOVE</span><span class="logo-sub">TECHNOLOGY LIMITED</span></span>
       </a>
       <ul class="nav-links">
         <li><a href="#ecosystem">Ecosystem</a></li>
         <li><a href="#platform">Platform</a></li>
         <li><a href="#products">Products</a></li>
+        <li><a href="#solidmove-ai">SolidMove AI</a></li>
         <li><a href="about.html">Company</a></li>
         <li><a href="contact.html" class="nav-cta">Contact</a></li>
       </ul>
@@ -235,6 +261,32 @@
       </div>
     </section>
 
+    <section class="ai-showcase" id="solidmove-ai">
+      <div class="container ai-showcase-grid">
+        <div class="ai-copy">
+          <span class="section-tag">INTELLIGENCE IN THE ECOSYSTEM</span>
+          <h2>Meet <span class="highlight">SolidMove AI.</span></h2>
+          <p>SolidMove AI is presented as an intelligent co-pilot concept within the Steph-Tech ecosystem, bringing assistance and useful tools into one experience. OSA is its AI engine.</p>
+          <p>The product concept includes chat assistance, terminal tools, collaboration, billing, research, publishing and support modules.</p>
+          <div class="ai-tags"><span>OSA Assistant</span><span>Terminal</span><span>Solidarity</span><span>PayClarity</span><span>Research</span><span>Support</span></div>
+          <a href="#products" class="btn-secondary">Explore the product ecosystem</a>
+        </div>
+        <div class="ai-device" aria-label="Illustrative SolidMove AI dashboard concept">
+          <div class="ai-device-head"><div class="ai-device-brand"><img src="assets/solidmove-mark.svg" alt=""><span>SolidMove AI</span></div><span class="ai-status">● Concept preview</span></div>
+          <div class="ai-welcome"><small>YOUR INTELLIGENT CO-PILOT</small><h3>Good morning, Steph-Tech.</h3><p>One connected place for assistance, tools and focused work.</p></div>
+          <div class="ai-modules">
+            <div class="ai-module"><span class="ai-module-icon">✦</span><b>OSA Assistant</b><small>AI chat and assistance</small></div>
+            <div class="ai-module"><span class="ai-module-icon">⌘</span><b>Terminal</b><small>Developer tools</small></div>
+            <div class="ai-module"><span class="ai-module-icon">◉</span><b>Solidarity</b><small>Collaboration space</small></div>
+            <div class="ai-module"><span class="ai-module-icon">▣</span><b>PayClarity</b><small>Billing and plans</small></div>
+            <div class="ai-module"><span class="ai-module-icon">⌕</span><b>Research</b><small>Studies and knowledge</small></div>
+            <div class="ai-module"><span class="ai-module-icon">♡</span><b>Support</b><small>Help and service</small></div>
+          </div>
+          <p class="ai-note">Illustrative interface based on the supplied product concept; it is not a live application preview.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="company-section">
       <div class="container company-grid">
         <div class="company-copy">
@@ -261,7 +313,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <div class="logo-icon">◆</div><span class="logo-text">SOLIDMOVE</span><span class="logo-sub">TECHNOLOGY LIMITED</span>
+          <img class="footer-mark" src="assets/solidmove-mark.svg" alt="SolidMove mark"><span class="logo-text">SOLIDMOVE</span><span class="logo-sub">TECHNOLOGY LIMITED</span>
           <p>One Company • One Ecosystem • One Platform • One Core • Many Products.<br>RC 9619709 · Nigeria</p>
         </div>
         <div class="footer-links"><h4>Explore</h4><a href="#ecosystem">Ecosystem</a><a href="#platform">Architecture</a><a href="#products">Products</a><a href="about.html">About us</a></div>

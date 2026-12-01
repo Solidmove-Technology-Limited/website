@@ -1,328 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b16">
-  <meta name="description" content="SolidMove Technology LIMITED builds secure, connected digital systems through the Steph-Tech ecosystem. One company. One core. One identity. One governor.">
-  <meta property="og:title" content="SolidMove Technology LIMITED">
-  <meta property="og:description" content="One Company • One Ecosystem • One Platform • One Core • Many Products.">
-  <meta property="og:type" content="website">
-  <title>SolidMove Technology LIMITED | Steph-Tech Ecosystem</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <style>
-    :root { --primary:#55d9f5; --secondary:#8a70ff; --accent:#f5b94c; --dark:#070b16; --darker:#050812; --gray:#a1acc2; --border:rgba(255,255,255,.1); }
-    body { background:var(--dark); }
-    .navbar { background:rgba(7,11,22,.88); }
-    .nav-links a { color:#c0c9d8; }
-    .nav-cta { color:var(--primary)!important; }
-    .brand-mark { width:38px; height:38px; object-fit:contain; flex:0 0 auto; }
-    .footer-mark { width:54px; height:54px; object-fit:contain; display:block; margin-bottom:10px; }
-    .ai-showcase { padding:100px 0; background:linear-gradient(180deg,#080e1c,#070b16); }
-    .ai-showcase-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
-    .ai-copy h2 { font-size:clamp(30px,4vw,44px); line-height:1.15; margin:12px 0 18px; }
-    .ai-copy p { color:var(--gray); line-height:1.85; margin-bottom:18px; }
-    .ai-tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:22px; }
-    .ai-tags span { border:1px solid var(--border); background:rgba(255,255,255,.04); padding:8px 12px; border-radius:30px; color:#dce6f5; font-size:12px; }
-    .ai-device { border:1px solid rgba(255,255,255,.15); border-radius:22px; background:#0d1020; padding:18px; box-shadow:0 25px 80px rgba(0,0,0,.35); }
-    .ai-device-head { display:flex; justify-content:space-between; align-items:center; padding:4px 2px 16px; border-bottom:1px solid var(--border); }
-    .ai-device-brand { display:flex; align-items:center; gap:10px; font-weight:800; }
-    .ai-device-brand img { width:34px; height:34px; }
-    .ai-status { color:#65dfac; font-size:11px; }
-    .ai-welcome { padding:20px 4px 16px; }
-    .ai-welcome small { color:#b5a2ff; font-weight:700; letter-spacing:1px; }
-    .ai-welcome h3 { font-size:23px; margin:7px 0; }
-    .ai-welcome p { color:var(--gray); font-size:13px; }
-    .ai-modules { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
-    .ai-module { padding:14px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.035); }
-    .ai-module b { display:block; font-size:13px; margin-bottom:5px; }
-    .ai-module small { color:var(--gray); font-size:11px; line-height:1.5; }
-    .ai-module-icon { font-size:18px; margin-bottom:7px; display:block; }
-    .ai-note { color:#8995aa; font-size:11px; line-height:1.6; margin-top:14px; }
-    .hamburger { background:transparent; border:0; padding:6px; }
-    .hero { min-height:760px; padding:150px 0 100px; }
-    .hero-grid { grid-template-columns:1.08fr .92fr; gap:48px; }
-    .hero-title { max-width:720px; font-size:clamp(42px,5.6vw,70px); letter-spacing:-2.8px; }
-    .hero-subtitle { max-width:590px; line-height:1.8; }
-    .hero .badge { color:var(--primary); }
-    .hero-buttons { margin-bottom:34px; }
-    .btn-primary { background:var(--primary); color:#07111d; }
-    .btn-secondary { border-color:rgba(255,255,255,.25); }
-    .hero-stats { gap:32px; flex-wrap:wrap; }
-    .stat-number { font-size:22px; }
-    .stat-label { max-width:150px; line-height:1.5; }
-    .hero-visual { min-height:390px; }
-    .orb-animation { width:360px; height:360px; }
-    .orb-core { width:108px; height:108px; background:radial-gradient(circle at 35% 30%,#fff,var(--primary) 30%,var(--secondary) 85%); }
-    .orb-ring { border-color:rgba(85,217,245,.3); }
-    .orb-label { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); z-index:3; color:#07111d; font-size:14px; font-weight:900; letter-spacing:2px; }
-    .section-header h2 { letter-spacing:-1.2px; }
-    .ecosystem,.technology { background:#080e1c; }
-    .chain { max-width:650px; }
-    .chain-node { position:relative; background:rgba(255,255,255,.035); }
-    .chain-node strong { color:#fff; }
-    .chain-node small { display:block; color:var(--primary); font-size:10px; font-weight:800; letter-spacing:1.5px; margin-bottom:5px; }
-    .chain-arrow { color:var(--primary); }
-    .chain-final { border-color:rgba(245,185,76,.45); background:rgba(245,185,76,.06); }
-    .chain-products { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:12px; }
-    .chain-products .chain-node { padding:18px 10px; }
-    .values-grid,.tech-grid { grid-template-columns:repeat(3,1fr); }
-    .value-card,.tech-card { background:rgba(255,255,255,.035); }
-    .value-card h3 { font-size:18px; }
-    .value-sub { color:var(--primary); }
-    .products-section { padding:100px 0; }
-    .product-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-    .product-card { padding:26px; min-height:205px; border:1px solid var(--border); border-radius:16px; background:rgba(255,255,255,.035); transition:.25s ease; }
-    .product-card:hover { transform:translateY(-5px); border-color:rgba(85,217,245,.4); }
-    .product-card .product-kicker { color:var(--primary); font-size:10px; font-weight:800; letter-spacing:1.7px; text-transform:uppercase; }
-    .product-card h3 { margin:12px 0 8px; font-size:21px; }
-    .product-card p { color:var(--gray); font-size:14px; line-height:1.75; }
-    .product-card a { display:inline-block; margin-top:15px; color:var(--primary); font-size:13px; font-weight:700; }
-    .governance-band { padding:54px 0; background:linear-gradient(110deg,rgba(85,217,245,.09),rgba(138,112,255,.09)); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-    .governance-inner { display:flex; justify-content:space-between; align-items:center; gap:28px; }
-    .governance-inner h2 { font-size:clamp(25px,3vw,36px); margin-bottom:8px; }
-    .governance-inner p { color:var(--gray); max-width:700px; }
-    .governance-steps { display:flex; gap:8px; flex-wrap:wrap; margin-top:20px; }
-    .governance-steps span { padding:8px 12px; border:1px solid var(--border); border-radius:30px; color:#dce6f5; font-size:12px; font-weight:700; }
-    .company-section { padding:100px 0; }
-    .company-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
-    .company-copy h2 { font-size:clamp(30px,4vw,44px); line-height:1.15; margin-bottom:18px; }
-    .company-copy p { color:var(--gray); line-height:1.85; margin-bottom:16px; }
-    .company-facts { border:1px solid var(--border); border-radius:16px; overflow:hidden; background:rgba(255,255,255,.025); }
-    .fact { display:flex; justify-content:space-between; gap:20px; padding:15px 18px; border-bottom:1px solid var(--border); font-size:13px; }
-    .fact:last-child { border-bottom:0; }
-    .fact span:first-child { color:var(--gray); }
-    .fact strong { color:#fff; text-align:right; }
-    .footer { background:#040710; border-top:1px solid var(--border); }
-    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:35px; padding:55px 0 35px; }
-    .footer-brand p { color:var(--gray); margin-top:16px; font-size:13px; line-height:1.7; }
-    .footer-links { display:flex; flex-direction:column; gap:10px; }
-    .footer-links h4 { margin-bottom:5px; color:#fff; }
-    .footer-links a { color:var(--gray); font-size:13px; }
-    .footer-links a:hover { color:var(--primary); }
-    .footer-bottom { display:flex; justify-content:space-between; gap:20px; padding:20px 0; border-top:1px solid var(--border); color:var(--gray); font-size:12px; }
-    .text-link { color:var(--primary); text-decoration:underline; text-underline-offset:3px; }
-    @media(max-width:900px) {
-      .hero-grid,.company-grid,.ai-showcase-grid { grid-template-columns:1fr; text-align:center; }
-      .ai-tags { justify-content:center; }
-      .hero-subtitle { margin-left:auto; margin-right:auto; }
-      .hero-buttons,.hero-stats { justify-content:center; }
-      .hero-visual { min-height:300px; }
-      .orb-animation { transform:scale(.85); }
-      .values-grid,.tech-grid,.product-grid { grid-template-columns:repeat(2,1fr); }
-      .governance-inner { display:block; text-align:center; }
-      .governance-steps { justify-content:center; }
-      .company-copy { text-align:center; }
-    }
-    @media(max-width:600px) {
-      .hero { padding-top:120px; min-height:auto; }
-      .hero-title { font-size:42px; letter-spacing:-1.8px; }
-      .hero-stats { gap:20px; }
-      .values-grid,.tech-grid,.product-grid,.chain-products { grid-template-columns:1fr; }
-      .ai-modules { grid-template-columns:repeat(2,1fr); }
-      .orb-animation { transform:scale(.72); margin:-25px 0; }
-      .section-header h2 { font-size:32px; }
-      .footer-grid { grid-template-columns:1fr 1fr; }
-      .footer-brand { grid-column:1/-1; }
-      .footer-bottom { flex-direction:column; text-align:center; }
-      .fact { align-items:flex-start; }
-    }
-    @media(prefers-reduced-motion:reduce) {
-      *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
-    }
-  </style>
-</head>
-<body>
-  <nav class="navbar" aria-label="Main navigation">
-    <div class="container">
-      <a href="index.html" class="nav-brand" aria-label="SolidMove home">
-        <img class="brand-mark" src="assets/solidmove-mark.svg" alt="SolidMove mark">
-        <span class="brand-text"><span class="logo-text">SOLIDMOVE</span><span class="logo-sub">TECHNOLOGY LIMITED</span></span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="#ecosystem">Ecosystem</a></li>
-        <li><a href="#platform">Platform</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#solidmove-ai">SolidMove AI</a></li>
-        <li><a href="about.html">Company</a></li>
-        <li><a href="contact.html" class="nav-cta">Contact</a></li>
-      </ul>
-      <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="SolidMove Technology LIMITED builds and operates its technology through the Steph-Tech Ecosystem, on a shared Pyramide platform and DPY Core.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SolidMove Technology LIMITED | Steph-Tech Ecosystem">
+<meta property="og:description" content="SolidMove Technology LIMITED builds and operates its technology through the Steph-Tech Ecosystem, on a shared Pyramide platform and DPY Core.">
+<title>SolidMove Technology LIMITED | Steph-Tech Ecosystem</title>
+<link rel="icon" href="assets/solidmove-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head><body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html" aria-label="SolidMove Technology LIMITED home">
+   <img src="assets/solidmove-mark.svg" alt="" width="42" height="42">
+   <span><strong>SolidMove</strong><small>TECHNOLOGY LIMITED</small></span>
+  </a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="main-nav" aria-label="Main navigation">
+   <a href="index.html">Home</a><a href="architecture.html">Architecture</a><a href="solidmove-access.html">SolidMove Access</a><a href="osa.html">OSA</a><a href="products.html">Products</a><a class="nav-contact" href="contact.html">Contact</a>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="badge">A NIGERIAN TECHNOLOGY COMPANY · RC 9619709</span>
-          <h1 class="hero-title">One foundation.<br><span class="highlight">Many possibilities.</span></h1>
-          <p class="hero-subtitle">SolidMove Technology LIMITED builds and operates connected digital technology through the Steph-Tech ecosystem — bringing platforms, intelligence, identity and governance together under one shared architecture.</p>
-          <div class="hero-buttons">
-            <a href="#ecosystem" class="btn-primary">Explore our ecosystem</a>
-            <a href="contact.html" class="btn-secondary">Talk to our team</a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat"><span class="stat-number">1</span><span class="stat-label">Company. One accountable foundation.</span></div>
-            <div class="stat"><span class="stat-number">1</span><span class="stat-label">Core architecture shared across products.</span></div>
-            <div class="stat"><span class="stat-number">Many</span><span class="stat-label">Products built to work as one ecosystem.</span></div>
-          </div>
-        </div>
-        <div class="hero-visual" aria-label="Abstract illustration of a connected technology core">
-          <div class="orb-animation">
-            <div class="orb-ring ring-3"></div><div class="orb-ring ring-2"></div><div class="orb-ring ring-1"></div>
-            <div class="orb-core"><span class="orb-label">SMT</span></div>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <section class="ecosystem" id="ecosystem">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">THE STEPH-TECH ECOSYSTEM</span>
-          <h2>One company. <span class="highlight">One connected system.</span></h2>
-          <p>Steph-Tech is the technology ecosystem operated by SolidMove Technology LIMITED. Each layer has a defined role and works from a shared foundation.</p>
-        </div>
-        <div class="chain">
-          <div class="chain-node">
-            <small>LEGAL COMPANY</small><div class="chain-icon">🏢</div>
-            <h4>SolidMove Technology LIMITED</h4><p>The registered company that builds, owns and operates its technology.</p>
-          </div>
-          <div class="chain-arrow" aria-hidden="true">↓</div>
-          <div class="chain-node chain-final">
-            <small>TECHNOLOGY ECOSYSTEM</small><div class="chain-icon">◇</div>
-            <h4>Steph-Tech</h4><p>The connected ecosystem bringing the company's technology and products together.</p>
-          </div>
-          <div class="chain-arrow" aria-hidden="true">↓</div>
-          <div class="chain-node">
-            <small>SHARED BACKEND PLATFORM</small><div class="chain-icon">▦</div>
-            <h4>Pyramide</h4><p>The shared platform connecting applications, services, data, APIs, identity and system operations.</p>
-          </div>
-          <div class="chain-arrow" aria-hidden="true">↓</div>
-          <div class="chain-node chain-final">
-            <small>CORE CONTROL LAYER</small><div class="chain-icon">⬡</div>
-            <h4>DPY Core</h4><p>The central control and enforcement layer for identity, permissions, actions and audit.</p>
-          </div>
-          <div class="chain-arrow" aria-hidden="true">↓</div>
-          <div class="chain-products">
-            <div class="chain-node"><h4>OSA</h4><p>AI engine</p></div>
-            <div class="chain-node"><h4>UMBRAE</h4><p>Governance</p></div>
-            <div class="chain-node"><h4>Products</h4><p>Shared services</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="values" id="platform">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">THE CORE PRINCIPLE</span>
-          <h2>One core. <span class="highlight">One identity.</span> One governor.</h2>
-          <p>Our architecture is designed around shared foundations rather than disconnected product backends.</p>
-        </div>
-        <div class="values-grid">
-          <article class="value-card"><div class="value-icon">◈</div><h3>One Identity</h3><span class="value-sub">Identity</span><p>A consistent identity foundation for people, applications and services, with access controlled by permissions.</p></article>
-          <article class="value-card"><div class="value-icon">⬡</div><h3>One Core</h3><span class="value-sub">DPY Core</span><p>A shared control layer designed to enforce authorised access and keep system actions accountable.</p></article>
-          <article class="value-card"><div class="value-icon">⚖</div><h3>One Governor</h3><span class="value-sub">UMBRAE</span><p>A governance layer for policy, oversight and responsible operation across the ecosystem.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="governance-band">
-      <div class="container governance-inner">
-        <div>
-          <span class="section-tag">DPY CONTROL FLOW</span>
-          <h2>Every action has a path.</h2>
-          <p>Our stated control model follows a clear sequence: identity is established, permission is checked, an action is performed, and the event is recorded for audit.</p>
-          <div class="governance-steps"><span>01 · Identity</span><span>02 · Permission</span><span>03 · Action</span><span>04 · Audit</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="products-section" id="products">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">THE PRODUCT ECOSYSTEM</span>
-          <h2>Many products. <span class="highlight">One foundation.</span></h2>
-          <p>Focused products designed to serve different needs while aligning with the wider Steph-Tech architecture.</p>
-        </div>
-        <div class="product-grid">
-          <article class="product-card"><span class="product-kicker">Platform</span><h3>SolidMove</h3><p>The flagship platform bringing the company's digital services together.</p><a href="solidmove-app.html">Explore SolidMove →</a></article>
-          <article class="product-card"><span class="product-kicker">Payments</span><h3>PayClarity</h3><p>A financial technology product focused on clear, accountable payment experiences.</p><a href="payclarity.html">Explore PayClarity →</a></article>
-          <article class="product-card"><span class="product-kicker">Workspace</span><h3>OnSpace</h3><p>A connected workspace for organising ideas, information and operational work.</p><a href="onspace.html">Explore OnSpace →</a></article>
-          <article class="product-card"><span class="product-kicker">Artificial intelligence</span><h3>OSA</h3><p>The AI engine within the ecosystem, supporting intelligent interaction and assistance.</p><a href="osa.html">Explore OSA →</a></article>
-          <article class="product-card"><span class="product-kicker">Security</span><h3>SecureFlow</h3><p>An access-risk and threat-detection product direction for safer digital interactions.</p><span class="text-link">Part of the product ecosystem</span></article>
-          <article class="product-card"><span class="product-kicker">Governance</span><h3>UMBRAE</h3><p>The governance layer intended to support policy enforcement, oversight and accountability.</p><span class="text-link">Ecosystem governance</span></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="ai-showcase" id="solidmove-ai">
-      <div class="container ai-showcase-grid">
-        <div class="ai-copy">
-          <span class="section-tag">INTELLIGENCE IN THE ECOSYSTEM</span>
-          <h2>Meet <span class="highlight">SolidMove AI.</span></h2>
-          <p>SolidMove AI is presented as an intelligent co-pilot concept within the Steph-Tech ecosystem, bringing assistance and useful tools into one experience. OSA is its AI engine.</p>
-          <p>The product concept includes chat assistance, terminal tools, collaboration, billing, research, publishing and support modules.</p>
-          <div class="ai-tags"><span>OSA Assistant</span><span>Terminal</span><span>Solidarity</span><span>PayClarity</span><span>Research</span><span>Support</span></div>
-          <a href="#products" class="btn-secondary">Explore the product ecosystem</a>
-        </div>
-        <div class="ai-device" aria-label="Illustrative SolidMove AI dashboard concept">
-          <div class="ai-device-head"><div class="ai-device-brand"><img src="assets/solidmove-mark.svg" alt=""><span>SolidMove AI</span></div><span class="ai-status">● Concept preview</span></div>
-          <div class="ai-welcome"><small>YOUR INTELLIGENT CO-PILOT</small><h3>Good morning, Steph-Tech.</h3><p>One connected place for assistance, tools and focused work.</p></div>
-          <div class="ai-modules">
-            <div class="ai-module"><span class="ai-module-icon">✦</span><b>OSA Assistant</b><small>AI chat and assistance</small></div>
-            <div class="ai-module"><span class="ai-module-icon">⌘</span><b>Terminal</b><small>Developer tools</small></div>
-            <div class="ai-module"><span class="ai-module-icon">◉</span><b>Solidarity</b><small>Collaboration space</small></div>
-            <div class="ai-module"><span class="ai-module-icon">▣</span><b>PayClarity</b><small>Billing and plans</small></div>
-            <div class="ai-module"><span class="ai-module-icon">⌕</span><b>Research</b><small>Studies and knowledge</small></div>
-            <div class="ai-module"><span class="ai-module-icon">♡</span><b>Support</b><small>Help and service</small></div>
-          </div>
-          <p class="ai-note">Illustrative interface based on the supplied product concept; it is not a live application preview.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="company-section">
-      <div class="container company-grid">
-        <div class="company-copy">
-          <span class="section-tag">THE COMPANY</span>
-          <h2>Built with purpose.<br><span class="highlight">Designed to connect.</span></h2>
-          <p>SolidMove Technology LIMITED is a Nigerian technology company. Through the Steph-Tech ecosystem, the company develops its technology around a shared platform and core architecture intended to support multiple products.</p>
-          <p>We believe technology should be useful, secure, understandable and accountable — with clear ownership and a consistent foundation.</p>
-          <a href="about.html" class="btn-secondary">Learn about the company</a>
-        </div>
-        <div class="company-facts" aria-label="Company registration details">
-          <div class="fact"><span>Legal name</span><strong>SolidMove Technology LIMITED</strong></div>
-          <div class="fact"><span>Registration number</span><strong>RC 9619709</strong></div>
-          <div class="fact"><span>Registration date</span><strong>17 June 2026</strong></div>
-          <div class="fact"><span>Register status</span><strong>ACTIVE (CAC public search)</strong></div>
-          <div class="fact"><span>Jurisdiction</span><strong>Nigeria</strong></div>
-          <div class="fact"><span>Ecosystem</span><strong>Steph-Tech</strong></div>
-          <div class="fact"><span>Founder &amp; CEO</span><strong>Stephen Osabuohein</strong></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img class="footer-mark" src="assets/solidmove-mark.svg" alt="SolidMove mark"><span class="logo-text">SOLIDMOVE</span><span class="logo-sub">TECHNOLOGY LIMITED</span>
-          <p>One Company • One Ecosystem • One Platform • One Core • Many Products.<br>RC 9619709 · Nigeria</p>
-        </div>
-        <div class="footer-links"><h4>Explore</h4><a href="#ecosystem">Ecosystem</a><a href="#platform">Architecture</a><a href="#products">Products</a><a href="about.html">About us</a></div>
-        <div class="footer-links"><h4>Connect</h4><a href="contact.html">Contact</a><a href="mailto:solidmovetechnologylimited@gmail.com">Company email</a><a href="https://github.com/Solidmove-Technology-Limited" target="_blank" rel="noopener noreferrer">GitHub organisation</a><a href="https://icrp.cac.gov.ng/public-search" target="_blank" rel="noopener noreferrer">CAC public search</a></div>
-      </div>
-      <div class="footer-bottom"><span>© 2026 SolidMove Technology LIMITED. All rights reserved.</span><span>Technology operated through the Steph-Tech ecosystem.</span></div>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-
-</body>
-</html>
+ </div>
+</header><main id="main">
+<section class="hero"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">A NIGERIAN TECHNOLOGY COMPANY <span>·</span> RC 9619709</p><h1>One foundation.<br><em>Many possibilities.</em></h1><p class="lead">We build, own and operate connected digital technology through the Steph-Tech Ecosystem — bringing identity, platforms, intelligence and governance together under one shared architecture.</p><div class="actions"><a class="button button-gold" href="solidmove-access.html">Explore SolidMove Access</a><a class="button button-ghost" href="architecture.html">Explore our architecture</a></div><div class="hero-proof"><span><b>01</b> Company</span><span><b>01</b> Ecosystem</span><span><b>01</b> Shared core</span></div></div><div class="hero-art" aria-label="Abstract connected technology core"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core-mark"><img src="assets/solidmove-mark.svg" alt=""><span>SMT</span></div><div class="orbit-label label-top">IDENTITY</div><div class="orbit-label label-right">INTELLIGENCE</div><div class="orbit-label label-bottom">GOVERNANCE</div><div class="orbit-label label-left">PLATFORM</div></div></div></section>
+<section class="section section-intro"><div class="container split"><div><p class="eyebrow">WHO WE ARE</p><h2>One company. <em>One connected system.</em></h2></div><div><p class="lead">SolidMove Technology LIMITED is the legal company. Steph-Tech is the ecosystem through which the company develops and operates its technology. Our products share a common platform and core rather than growing as disconnected systems.</p><a class="text-link" href="about.html">Discover the company <span>↗</span></a></div></div></section>
+<section class="section section-dark"><div class="container"><div class="section-heading"><p class="eyebrow">THE TECHNOLOGY FOUNDATION</p><h2>Designed to work <em>as one.</em></h2><p>Each layer has a defined responsibility. Together, they provide a shared foundation for products across the ecosystem.</p></div><div class="architecture-stack">
+ <a class="stack-card" href="about.html"><span class="stack-index">01</span><div><small>LEGAL COMPANY</small><h3>SolidMove Technology LIMITED</h3><p>The registered company that builds, owns and operates the technology.</p></div><span class="stack-arrow">↗</span></a>
+ <a class="stack-card" href="about.html"><span class="stack-index">02</span><div><small>ECOSYSTEM</small><h3>Steph-Tech</h3><p>The connected technology ecosystem bringing platforms and products together.</p></div><span class="stack-arrow">↗</span></a>
+ <a class="stack-card" href="pyramidedi.html"><span class="stack-index">03</span><div><small>SHARED BACKEND PLATFORM</small><h3>Pyramide</h3><p>Shared services for applications, APIs, data, identity and system operations.</p></div><span class="stack-arrow">↗</span></a>
+ <a class="stack-card stack-highlight" href="architecture.html"><span class="stack-index">04</span><div><small>CORE CONTROL ENGINE</small><h3>DPY Core</h3><p>The central policy and permission enforcement layer. Actions pass through the core.</p></div><span class="stack-arrow">↗</span></a>
+ </div><div class="governance-note"><span class="governance-symbol">◈</span><div><strong>UMBRAE governance</strong><p>Governance and oversight across the architecture. OSA provides the ecosystem's AI engine.</p></div></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">PRODUCT ECOSYSTEM</p><h2>Many products. <em>One foundation.</em></h2><p>Products are developed for distinct needs while aligning with the shared architecture.</p></div><div class="product-grid">
+ <a class="product-card featured" href="solidmove-access.html"><span class="product-status">FLAGSHIP · FIRST PRODUCT</span><div class="product-icon">◈</div><h3>SolidMove Access</h3><p>Identity, authentication and governed access built on Pyramide and DPY Core.</p><span class="card-link">Explore product ↗</span></a>
+ <a class="product-card" href="osa.html"><span class="product-status">AI ENGINE</span><div class="product-icon">✳</div><h3>OSA</h3><p>Artificial intelligence and assistant capabilities within the Steph-Tech Ecosystem.</p><span class="card-link">Explore OSA ↗</span></a>
+ <a class="product-card" href="payclarity.html"><span class="product-status">PAYMENTS & BILLING</span><div class="product-icon">◉</div><h3>PayClarity</h3><p>A product direction for clear, accountable payment and billing experiences.</p><span class="card-link">Explore PayClarity ↗</span></a>
+ <a class="product-card" href="secureflow.html"><span class="product-status">SECURITY</span><div class="product-icon">⬡</div><h3>SecureFlow</h3><p>Real-time access threat detection and risk assessment API direction.</p><span class="card-link">Explore SecureFlow ↗</span></a>
+ <a class="product-card" href="onspace.html"><span class="product-status">WORKSPACE</span><div class="product-icon">▦</div><h3>OnSpace</h3><p>A workspace concept for organising founder ideas and ecosystem operations.</p><span class="card-link">Explore OnSpace ↗</span></a>
+ <a class="product-card" href="architecture.html"><span class="product-status">PLATFORM</span><div class="product-icon">⌘</div><h3>Pyramide</h3><p>The shared backend platform powering connected services across products.</p><span class="card-link">Explore architecture ↗</span></a>
+ </div></div></section>
+<section class="closing-band"><div class="container closing-inner"><div><p class="eyebrow">BUILDING WITH PURPOSE</p><h2>Technology should connect.<br><em>Not fragment.</em></h2><p>One company. One ecosystem. One platform. One core. Many products.</p></div><a class="button button-gold" href="contact.html">Connect with SolidMove ↗</a></div></section></main><footer class="site-footer">
+ <div class="container footer-grid">
+  <div class="footer-brand"><a class="brand" href="index.html"><img src="assets/solidmove-mark.svg" alt="" width="42" height="42"><span><strong>SolidMove</strong><small>TECHNOLOGY LIMITED</small></span></a><p>One Company • One Ecosystem • One Platform • One Core • Many Products.</p></div>
+  <div><h3>Explore</h3><a href="architecture.html">Technology architecture</a><a href="solidmove-access.html">SolidMove Access</a><a href="products.html">Products</a><a href="blog.html">Insights</a></div>
+  <div><h3>Company</h3><a href="about.html">About</a><a href="leadership.html">Leadership</a><a href="contact.html">Contact</a><a href="https://github.com/Solidmove-Technology-Limited" target="_blank" rel="noopener">GitHub organization</a></div>
+  <div><h3>Contact</h3><a href="mailto:solidmovetechnologylimited@gmail.com">solidmovetechnologylimited@gmail.com</a><p>Benin City, Edo State, Nigeria</p><p>RC 9619709</p></div>
+ </div>
+ <div class="container footer-bottom"><span>© 2026 SolidMove Technology LIMITED. All rights reserved.</span><span>Built within the Steph-Tech Ecosystem.</span></div>
+</footer></body></html>

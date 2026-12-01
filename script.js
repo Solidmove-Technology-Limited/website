@@ -98,7 +98,8 @@ function animateStats() {
         const text = stat.textContent;
         if (text === '∞') return;
 
-        const target = parseInt(text);
+        const target = parseInt(text, 10);
+        if (!Number.isFinite(target)) return;
         let current = 0;
         const increment = Math.ceil(target / 50);
         const duration = 2000;

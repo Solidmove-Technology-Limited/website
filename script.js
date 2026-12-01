@@ -2,15 +2,17 @@
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
 
-if (hamburger) {
+if (hamburger && navLinks) {
     hamburger.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
+        const isOpen = navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', String(isOpen));
     });
 }
 
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         if (navLinks) navLinks.classList.remove('active');
+        if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
     });
 });
 

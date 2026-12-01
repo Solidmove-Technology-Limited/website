@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+<title id="title">SolidMove mark</title><desc id="desc">A blue and cyan flowing S mark with pixel squares, inspired by the supplied SolidMove brand reference.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d8ef"/><stop offset=".48" stop-color="#0879ed"/><stop offset="1" stop-color="#0050bd"/></linearGradient></defs>
+<path fill="url(#g)" d="M475 105H250c-80 0-140 55-140 130 0 56 34 93 94 115l120 44c27 10 40 22 40 39 0 21-18 36-48 36H162l-64 75h229c86 0 146-54 146-132 0-60-34-98-99-122l-116-43c-27-10-40-21-40-36 0-19 17-32 45-32h151z"/>
+<path fill="url(#g)" d="M84 475h80l-48 66H36z"/>
+<g fill="#00c9ed"><rect x="480" y="58" width="28" height="28" rx="2"/><rect x="526" y="24" width="22" height="22" rx="2"/><rect x="560" y="4" width="16" height="16" rx="2"/><rect x="520" y="102" width="24" height="24" rx="2"/><rect x="558" y="72" width="20" height="20" rx="2"/><rect x="455" y="145" width="22" height="22" rx="2"/></g>
+</svg>

@@ -2,15 +2,17 @@
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
 
-if (hamburger) {
+if (hamburger && navLinks) {
     hamburger.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
+        const isOpen = navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', String(isOpen));
     });
 }
 
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         if (navLinks) navLinks.classList.remove('active');
+        if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
     });
 });
 
@@ -96,7 +98,8 @@ function animateStats() {
         const text = stat.textContent;
         if (text === '∞') return;
 
-        const target = parseInt(text);
+        const target = parseInt(text, 10);
+        if (!Number.isFinite(target)) return;
         let current = 0;
         const increment = Math.ceil(target / 50);
         const duration = 2000;
